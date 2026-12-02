@@ -1,9 +1,10 @@
 pipeline{
     agent any
+    
     stages{
         stage('Clone repo'){
             steps{
-                git branch: 'main', url: 'https://github.com/prashantgohel321/DevOps-Project-Two-Tier-Flask-App.git'
+                git branch: 'main', url: 'https://github.com/Darshandibya92/2Tier-application-Flask-mysql-.git'
             }
         }
         stage('Build image'){
