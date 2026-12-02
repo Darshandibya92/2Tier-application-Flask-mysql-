@@ -4,7 +4,7 @@ pipeline{
     stages{
         stage('Clone repo'){
             steps{
-                git clone https://github.com/Darshandibya92/2Tier-application-Flask-mysql-.git
+                sh 'git clone https://github.com/Darshandibya92/2Tier-application-Flask-mysql-.git'
             }
         }
         stage('Build image'){
